@@ -35,4 +35,4 @@ Android refuses an update signed with any other key.
 2. If asked, allow your browser or Files app to install apps.
 3. Open AkuafoLinks.
 
-Only download AkuafoLinks from this page or from akuafolinks.onrender.com. AkuafoLinks never asks for money to join, and never asks for your MoMo PIN.
+Only download AkuafoLinks from this page or from akuafolinks.com. AkuafoLinks never asks for money to join, and never asks for your MoMo PIN.
